@@ -1,6 +1,6 @@
 # ZH-CN
 
-## 由于我们正将该游戏迁移至Java平台，所以在一段时间内它都不会更新。
+## 本仓库已弃用，请移步至[HotCityBeta仓库](https://github.com/Mogm-Dev/HotCityBeta)
 
 欢迎来到HotCity，这是一个回合制战争游戏！
 
@@ -23,7 +23,7 @@ Alpha-B的第一个正式版（ab1.0.0a-normal）预计于2026年9月发布
 
 # EN-US
 
-## As we are migrating the game to the Java platform, it will not receive updates for some time.
+## This Project Has Been Deprecated, Please Go To [HotCityBeta Repository](https://github.com/Mogm-Dev/HotCityBeta)
 
 Welcome to HotCity, a turn-based war game!
 
@@ -44,4 +44,4 @@ The first official release of Alpha-B (ab1.0.0a-normal) is expected to be releas
 
 ## <ins>***Please Note***
 
-The next development cycle of HotCity (Beta) will release version files in the [HotCityBeta repository](https://github.com/Mogm-Dev/HotCityBeta). Beta versions will not be released here.
+The next development cycle of HotCity (Beta) will release version files in the [HotCityBeta Repository](https://github.com/Mogm-Dev/HotCityBeta). Beta versions will not be released here.
